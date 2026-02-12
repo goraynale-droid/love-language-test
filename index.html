@@ -1,0 +1,203 @@
+!DOCTYPE html
+html lang=zh-CN
+head
+    meta charset=UTF-8
+    meta name=viewport content=width=device-width, initial-scale=1.0
+    title伴侣关系分析：爱的五种语言测试title
+    style
+        body {
+            font-family -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color #f4f7f6;
+            color #333;
+            line-height 1.6;
+            display flex;
+            justify-content center;
+            padding 20px;
+        }
+        .container {
+            max-width 700px;
+            width 100%;
+            background #fff;
+            padding 25px 40px;
+            border-radius 12px;
+            box-shadow 0 4px 15px rgba(0,0,0,0.08);
+        }
+        h1 {
+            color #e57373;  A soft red color 
+            text-align center;
+            font-size 24px;
+        }
+        .question {
+            margin-bottom 25px;
+            border-left 3px solid #e57373;
+            padding-left 15px;
+        }
+        .question p {
+            font-weight bold;
+            margin-bottom 10px;
+        }
+        label {
+            display block;
+            background-color #fdf6f6;
+            padding 12px;
+            margin-bottom 8px;
+            border-radius 8px;
+            cursor pointer;
+            transition background-color 0.3s;
+        }
+        labelhover {
+            background-color #fce4ec;
+        }
+        input[type=radio] {
+            margin-right 10px;
+        }
+        button {
+            display block;
+            width 100%;
+            padding 15px;
+            font-size 18px;
+            font-weight bold;
+            color #fff;
+            background-color #e57373;
+            border none;
+            border-radius 8px;
+            cursor pointer;
+            transition background-color 0.3s;
+        }
+        buttonhover {
+            background-color #d84315;
+        }
+        .result {
+            display none;  Initially hidden 
+            margin-top 30px;
+            padding 20px;
+            background-color #fff3e0;
+            border 1px solid #ffcc80;
+            border-radius 8px;
+        }
+        .result h3 {
+            color #d84315;
+            text-align center;
+        }
+    style
+head
+body
+
+div class=container
+    h1伴侣关系分析：爱的五种语言测试h1
+    
+    div id=quiz
+        div class=question
+            p1. 对你来说，哪种情况更让你感到被爱？p
+            labelinput type=radio name=q1 value=words 伴侣发自内心地对我说：“你对我来说太重要了。”label
+            labelinput type=radio name=q1 value=touch 伴侣在沙发上从背后给我一个温暖的拥抱。label
+        div
+        div class=question
+            p2. 当你生日或纪念日时，你更期待？p
+            labelinput type=radio name=q2 value=time 伴侣为我精心计划了一整天的活动，全程陪伴。label
+            labelinput type=radio name=q2 value=gifts 收到伴侣用心挑选并包装好的礼物。label
+        div
+        div class=question
+            p3. 当你工作了一天，感觉非常疲惫时，你更希望伴侣？p
+            labelinput type=radio name=q3 value=words 对我说：“你辛苦了，你真的很棒！”label
+            labelinput type=radio name=q3 value=service 主动做好晚饭，并把家里收拾干净，让你能好好休息。label
+        div
+        div class=question
+            p4. 哪一个瞬间更让你心动？p
+            labelinput type=radio name=q4 value=touch 和伴侣并排走着，他她很自然地牵起我的手。label
+            labelinput type=radio name=q4 value=service 伴侣在我忙于一个重要项目时，主动帮我查资料、处理杂事。label
+        div
+        div class=question
+            p5. 你认为一段完美的关系，更需要？p
+            labelinput type=radio name=q5 value=time 排除所有干扰，定期进行高质量的二人独处。label
+            labelinput type=radio name=q5 value=touch 经常有亲密的身体接触，比如拥抱、亲吻。label
+        div
+        div class=question
+            p6. 伴侣出差回来，哪种做法更让你开心？p
+            labelinput type=radio name=q6 value=gifts 给我带回一件我之前提过想要、或者符合我心意的小礼物。label
+            labelinput type=radio name=q6 value=time 回家后第一件事就是放下行李，专心地听我分享这几天发生的事。label
+        div
+        div class=question
+            p7. 如果你们意见不合，哪种情况更能让你消气？p
+            labelinput type=radio name=q7 value=service 伴侣主动来帮你倒杯水，或者帮你把弄乱的东西收拾好。label
+            labelinput type=radio name=q7 value=words 伴侣真诚地向你道歉，并肯定你在这段关系中的重要性。label
+        div
+        div class=question
+            p8. 哪种“约会”方式你更喜欢？p
+            labelinput type=radio name=q8 value=time 即使只是在家里，但两人能专注地聊天，分享彼此的想法。label
+            labelinput type=radio name=q8 value=gifts 伴侣记得我随口提到的一个小东西，然后某天突然买来送给我。label
+        div
+        div class=question
+            p9. 当你情绪低落时，你更需要？p
+            labelinput type=radio name=q9 value=touch 伴侣静静地坐在你身边，给你一个可以依靠的肩膀。label
+            labelinput type=radio name=q9 value=words 伴侣鼓励你，并称赞你已经做得很好。label
+        div
+        div class=question
+            p10. 哪种行为更能体现伴侣的支持？p
+            labelinput type=radio name=q10 value=service 在你忙得不可开交时，伴侣默默帮你完成了你清单上的几项任务。label
+            labelinput type=radio name=q10 value=gifts 伴侣出差时，带回一个充满当地特色，并且明显是为你挑选的纪念品。label
+        div
+        button id=submitBtn查看我的“爱的语言”button
+    div
+
+    div id=result-container
+        div id=result-words class=result
+            h3你的主要“爱的语言”是：肯定的言词h3
+            pb你的内心独白：b“我需要听到你的爱。”p
+            pb解读：b对你而言，语言拥有巨大的力量。你喜欢听到赞美、鼓励、以及直接的爱意表达。伴侣一句“我爱你”、“你真棒”、“谢谢你”会让你感到无比满足。相反，刻薄、指责的言语会对你造成很大的伤害。p
+        div
+        div id=result-time class=result
+            h3你的主要“爱的语言”是：精心的时刻h3
+            pb你的内心独白：b“我需要你全部的注意力。”p
+            pb解读：b你最渴望的是伴侣全身心的陪伴。这不仅仅是在同一个空间，而是指没有手机、没有电视干扰的，专注于彼此的时刻。深入的交谈、共同的活动、一起计划未来，这些都会让你感到被深深地珍视。p
+        div
+        div id=result-gifts class=result
+            h3你的主要“爱的语言”是：接受礼物h3
+            pb你的内心独白：b“一个看得见的爱意象征。”p
+            pb解读：b你将礼物视为爱和思念的实体象征。礼物的价值不在于价格，而在于其背后所代表的心意、体贴和努力。一个在特殊日子、甚至在普通日子里收到的意外惊喜，都会让你明确地感受到自己是被在乎和惦记着的。p
+        div
+        div id=result-service class=result
+            h3你的主要“爱的语言”是：服务的行动h3
+            pb你的内心独白：b“行动胜于一切雄辩。”p
+            pb解读：b你相信“做”比“说”更重要。当伴侣用实际行动为你分担责任，比如在你疲惫时为你做一顿饭、帮你处理棘手的任务、或是在你需要时默默为你提供支持，你会感到最踏实、最真切的爱。p
+        div
+        div id=result-touch class=result
+            h3你的主要“爱的语言”是：身体的接触h3
+            pb你的内心独白：b“我需要感受你的温度。”p
+            pb解读：b身体的接触是你感受情感连接的主要渠道。一个拥抱、一次牵手、轻拍后背、或是在沙发上依偎在一起，这些亲密的举动对你来说是不可或缺的。它们能够直接、有力地传达安慰、支持和爱意。p
+        div
+    div
+div
+
+script
+    document.getElementById('submitBtn').addEventListener('click', function() {
+        const scores = { words 0, time 0, gifts 0, service 0, touch 0 };
+        const totalQuestions = 10;
+
+        for (let i = 1; i = totalQuestions; i++) {
+            const answer = document.querySelector(`input[name=q${i}]checked`);
+            if (answer) {
+                scores[answer.value]++;
+            } else {
+                alert(`请完成第 ${i} 题！`);
+                return;  Stop if any question is unanswered
+            }
+        }
+        
+         Hide all results first
+        document.querySelectorAll('.result').forEach(el = el.style.display = 'none');
+        
+         Find the primary language
+        let primaryLanguage = Object.keys(scores).reduce((a, b) = scores[a]  scores[b]  a  b);
+        
+         Display the result
+        const resultElement = document.getElementById(`result-${primaryLanguage}`);
+        if(resultElement) {
+            resultElement.style.display = 'block';
+            resultElement.scrollIntoView({ behavior 'smooth' });
+        }
+    });
+script
+
+body
+html
